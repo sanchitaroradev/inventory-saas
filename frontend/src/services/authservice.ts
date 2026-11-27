@@ -23,7 +23,7 @@ export const loginUser =async (email: string, password: string) => {
 
 export const registerUser =async (name: string, email: string, password: string) => {
     const res = await fetch(
-        `${BASE_URL}auth/register`,
+        `${BASE_URL}/auth/register`,
         {
             method: "POST",
             headers: {
